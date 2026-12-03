@@ -12,7 +12,7 @@ Scored work from [DataDriven](https://datadriven.io/u/aggie_walheim), committed 
 | [Daily Session and User Counts](./practice/sql/daily-session-and-user-counts) | SQL | Medium | 2026-11-25 |
 | [Daily and Weekly Active Users](./practice/sql/daily-and-weekly-active-users) | SQL | Easy | 2026-11-25 |
 | [The Lion's Share](./practice/sql/the-lion-s-share) | SQL | Medium | 2026-11-25 |
-| [Metric Range by Department](./practice/sql/metric-range-by-department) | SQL | Medium | 2026-11-20 |
+| [Metric Range by Department](./practice/sql/metric-range-by-department) | SQL | Easy | 2026-11-20 |
 | [Device Mix](./practice/sql/device-mix) | SQL | Easy | 2026-11-20 |
 | [Where the Fleet Lives](./practice/sql/where-the-fleet-lives) | SQL | Medium | 2026-11-19 |
 | [The Blast Radius](./practice/sql/the-blast-radius) | SQL | Medium | 2026-11-19 |
