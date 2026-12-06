@@ -22,7 +22,7 @@ Scored work from [DataDriven](https://datadriven.io/u/aggie_walheim), committed 
 | [The Budget Line](./practice/sql/the-budget-line) | SQL | Easy | 2026-11-13 |
 | [Non-Trivial Fatal Errors](./practice/sql/non-trivial-fatal-errors) | SQL | Medium | 2026-11-12 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-11-12 |
-| [Alert Count by Severity Tier](./practice/sql/alert-count-by-severity-tier) | SQL | Medium | 2026-11-08 |
+| [Alert Count by Severity Tier](./practice/sql/alert-count-by-severity-tier) | SQL | Easy | 2026-11-08 |
 | [Ad Clickers](./practice/sql/ad-clickers) | SQL | Easy | 2026-11-08 |
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-11-08 |
 | [Average Fulfillment Lag](./practice/sql/average-fulfillment-lag) | SQL | Hard | 2026-11-05 |
