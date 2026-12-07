@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/aggie_walheim), committed 
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Price Rank](./practice/sql/price-rank) | SQL | Easy | 2026-12-07 |
 | [Tokens With Non-Read Scope Prefix](./practice/sql/tokens-with-non-read-scope-prefix) | SQL | Easy | 2026-12-07 |
 | [Long Searches Containing 'er'](./practice/sql/long-searches-containing-er) | SQL | Easy | 2026-11-25 |
 | [Daily Session and User Counts](./practice/sql/daily-session-and-user-counts) | SQL | Easy | 2026-11-25 |
