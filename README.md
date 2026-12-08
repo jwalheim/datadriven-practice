@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/aggie_walheim), committed 
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Alert Hotspots by Service and Severity](./practice/sql/alert-hotspots-by-service-and-severity) | SQL | Easy | 2026-12-08 |
 | [Active Duo](./practice/sql/active-duo) | SQL | Easy | 2026-12-08 |
 | [Price Rank](./practice/sql/price-rank) | SQL | Easy | 2026-12-07 |
 | [Tokens With Non-Read Scope Prefix](./practice/sql/tokens-with-non-read-scope-prefix) | SQL | Easy | 2026-12-07 |
