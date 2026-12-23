@@ -13,7 +13,7 @@ Scored work from [DataDriven](https://datadriven.io/u/aggie_walheim), committed 
 | [Price Rank](./practice/sql/price-rank) | SQL | Easy | 2026-12-07 |
 | [Look But Don't Touch](./practice/sql/look-but-don-t-touch) | SQL | Easy | 2026-12-07 |
 | [Long Searches Containing 'er'](./practice/sql/long-searches-containing-er) | SQL | Easy | 2026-11-25 |
-| [Daily Session and User Counts](./practice/sql/daily-session-and-user-counts) | SQL | Easy | 2026-11-25 |
+| [Crowd Size](./practice/sql/crowd-size) | SQL | Easy | 2026-11-25 |
 | [Daily and Weekly Active Users](./practice/sql/daily-and-weekly-active-users) | SQL | Medium | 2026-11-25 |
 | [The Lion's Share](./practice/sql/the-lion-s-share) | SQL | Medium | 2026-11-25 |
 | [Metric Range by Department](./practice/sql/metric-range-by-department) | SQL | Hard | 2026-11-20 |
