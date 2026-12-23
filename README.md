@@ -11,7 +11,7 @@ Scored work from [DataDriven](https://datadriven.io/u/aggie_walheim), committed 
 | [Alert Hotspots by Service and Severity](./practice/sql/alert-hotspots-by-service-and-severity) | SQL | Easy | 2026-12-08 |
 | [Active Duo](./practice/sql/active-duo) | SQL | Easy | 2026-12-08 |
 | [Price Rank](./practice/sql/price-rank) | SQL | Easy | 2026-12-07 |
-| [Tokens With Non-Read Scope Prefix](./practice/sql/tokens-with-non-read-scope-prefix) | SQL | Easy | 2026-12-07 |
+| [Look But Don't Touch](./practice/sql/look-but-don-t-touch) | SQL | Easy | 2026-12-07 |
 | [Long Searches Containing 'er'](./practice/sql/long-searches-containing-er) | SQL | Easy | 2026-11-25 |
 | [Daily Session and User Counts](./practice/sql/daily-session-and-user-counts) | SQL | Easy | 2026-11-25 |
 | [Daily and Weekly Active Users](./practice/sql/daily-and-weekly-active-users) | SQL | Medium | 2026-11-25 |
