@@ -27,7 +27,7 @@ Scored work from [DataDriven](https://datadriven.io/u/aggie_walheim), committed 
 | [Non-Trivial Fatal Errors](./practice/sql/non-trivial-fatal-errors) | SQL | Medium | 2026-11-12 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-11-12 |
 | [Nobody's Pager](./practice/sql/nobody-s-pager) | SQL | Easy | 2026-11-08 |
-| [Ad Clickers](./practice/sql/ad-clickers) | SQL | Easy | 2026-11-08 |
+| [The Price of Curiosity](./practice/sql/the-price-of-curiosity) | SQL | Easy | 2026-11-08 |
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-11-08 |
 | [Average Fulfillment Lag](./practice/sql/average-fulfillment-lag) | SQL | Hard | 2026-11-05 |
 | [Top Metric Values](./practice/sql/top-metric-values) | SQL | Easy | 2026-11-05 |
