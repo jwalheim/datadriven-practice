@@ -16,7 +16,7 @@ Scored work from [DataDriven](https://datadriven.io/u/aggie_walheim), committed 
 | [Crowd Size](./practice/sql/crowd-size) | SQL | Easy | 2026-11-25 |
 | [Here Today](./practice/sql/here-today) | SQL | Medium | 2026-11-25 |
 | [The Lion's Share](./practice/sql/the-lion-s-share) | SQL | Medium | 2026-11-25 |
-| [Metric Range by Department](./practice/sql/metric-range-by-department) | SQL | Hard | 2026-11-20 |
+| [The Pecking Order](./practice/sql/the-pecking-order) | SQL | Hard | 2026-11-20 |
 | [Three of a Kind](./practice/sql/three-of-a-kind) | SQL | Medium | 2026-11-20 |
 | [Where the Fleet Lives](./practice/sql/where-the-fleet-lives) | SQL | Hard | 2026-11-19 |
 | [The Blast Radius](./practice/sql/the-blast-radius) | SQL | Hard | 2026-11-19 |
