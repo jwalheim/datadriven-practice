@@ -29,7 +29,7 @@ Scored work from [DataDriven](https://datadriven.io/u/aggie_walheim), committed 
 | [Nobody's Pager](./practice/sql/nobody-s-pager) | SQL | Easy | 2026-11-08 |
 | [The Price of Curiosity](./practice/sql/the-price-of-curiosity) | SQL | Easy | 2026-11-08 |
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-11-08 |
-| [Average Fulfillment Lag](./practice/sql/average-fulfillment-lag) | SQL | Hard | 2026-11-05 |
+| [The Ones Who Drifted](./practice/sql/the-ones-who-drifted) | SQL | Hard | 2026-11-05 |
 | [Top Metric Values](./practice/sql/top-metric-values) | SQL | Easy | 2026-11-05 |
 | [Before They Walk](./practice/sql/before-they-walk) | SQL | Medium | 2026-11-04 |
 | [Rough Landings](./practice/sql/rough-landings) | SQL | Medium | 2026-11-04 |
