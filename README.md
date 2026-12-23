@@ -23,7 +23,7 @@ Scored work from [DataDriven](https://datadriven.io/u/aggie_walheim), committed 
 | [Ghosts in the Campaign](./practice/sql/ghosts-in-the-campaign) | SQL | Hard | 2026-11-19 |
 | [One Last Look](./practice/sql/one-last-look) | SQL | Easy | 2026-11-17 |
 | [Where Quality Breaks](./practice/sql/where-quality-breaks) | SQL | Medium | 2026-11-17 |
-| [The Budget Line](./practice/sql/the-budget-line) | SQL | Hard | 2026-11-13 |
+| [A Cloud Divided](./practice/sql/a-cloud-divided) | SQL | Hard | 2026-11-13 |
 | [Famous Last Words](./practice/sql/famous-last-words) | SQL | Medium | 2026-11-12 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-11-12 |
 | [Nobody's Pager](./practice/sql/nobody-s-pager) | SQL | Easy | 2026-11-08 |
