@@ -8,7 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/aggie_walheim), committed 
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
-| [Alert Hotspots by Service and Severity](./practice/sql/alert-hotspots-by-service-and-severity) | SQL | Easy | 2026-12-08 |
+| [The Loudest Service](./practice/sql/the-loudest-service) | SQL | Easy | 2026-12-08 |
 | [Active Duo](./practice/sql/active-duo) | SQL | Easy | 2026-12-08 |
 | [Expensive Neighbors](./practice/sql/expensive-neighbors) | SQL | Easy | 2026-12-07 |
 | [Look But Don't Touch](./practice/sql/look-but-don-t-touch) | SQL | Easy | 2026-12-07 |
