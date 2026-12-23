@@ -39,7 +39,7 @@ Scored work from [DataDriven](https://datadriven.io/u/aggie_walheim), committed 
 | [Still Standing](./practice/sql/still-standing) | SQL | Hard | 2026-11-03 |
 | [Return on a Glance](./practice/sql/return-on-a-glance) | SQL | Medium | 2026-10-30 |
 | [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-10-29 |
-| [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-10-29 |
+| [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-10-29 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-10-29 |
 
 <!-- datadriven:index:end -->
