@@ -12,7 +12,7 @@ Scored work from [DataDriven](https://datadriven.io/u/aggie_walheim), committed 
 | [Active Duo](./practice/sql/active-duo) | SQL | Easy | 2026-12-08 |
 | [Expensive Neighbors](./practice/sql/expensive-neighbors) | SQL | Easy | 2026-12-07 |
 | [Look But Don't Touch](./practice/sql/look-but-don-t-touch) | SQL | Easy | 2026-12-07 |
-| [Long Searches Containing 'er'](./practice/sql/long-searches-containing-er) | SQL | Easy | 2026-11-25 |
+| [In So Many Words](./practice/sql/in-so-many-words) | SQL | Easy | 2026-11-25 |
 | [Crowd Size](./practice/sql/crowd-size) | SQL | Easy | 2026-11-25 |
 | [Here Today](./practice/sql/here-today) | SQL | Medium | 2026-11-25 |
 | [The Lion's Share](./practice/sql/the-lion-s-share) | SQL | Medium | 2026-11-25 |
